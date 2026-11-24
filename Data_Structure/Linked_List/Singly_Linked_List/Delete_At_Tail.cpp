@@ -1,4 +1,4 @@
-void delete_at_tail(Node* &head) {
+﻿void delete_at_tail(Node* &head) {
     Node* tmp = head;
     if (head == NULL) return; // empty list 
     if (head->next == NULL) { // Only one element so head will be set to NULL

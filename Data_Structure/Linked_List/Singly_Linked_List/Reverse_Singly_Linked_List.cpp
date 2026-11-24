@@ -1,4 +1,4 @@
-#include <bits/stdc++.h>
+﻿#include <bits/stdc++.h>
 
 using namespace std;
 
@@ -22,21 +22,21 @@ public:
 };
 void insert_at_tail(Node *&head, Node *&tail, int val)
 {
-    // নতুন একটি node তৈরি করছি
+    // à¦¨à¦¤à§à¦¨ à¦à¦•à¦Ÿà¦¿ node à¦¤à§ˆà¦°à¦¿ à¦•à¦°à¦›à¦¿
     Node *newNode = new Node(val);
 
-    // যদি list খালি থাকে
+    // à¦¯à¦¦à¦¿ list à¦–à¦¾à¦²à¦¿ à¦¥à¦¾à¦•à§‡
     if (head == NULL)
     {
-        head = newNode; // নতুন node-ই প্রথম node
-        tail = newNode; // নতুন node-ই শেষ node
+        head = newNode; // à¦¨à¦¤à§à¦¨ node-à¦‡ à¦ªà§à¦°à¦¥à¦® node
+        tail = newNode; // à¦¨à¦¤à§à¦¨ node-à¦‡ à¦¶à§‡à¦· node
         return;
     }
 
-    // বর্তমান শেষ node-এর সাথে নতুন node যুক্ত করছি
+    // à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦¶à§‡à¦· node-à¦à¦° à¦¸à¦¾à¦¥à§‡ à¦¨à¦¤à§à¦¨ node à¦¯à§à¦•à§à¦¤ à¦•à¦°à¦›à¦¿
     tail->next = newNode;
 
-    // Tail-কে নতুন শেষ node-এ নিয়ে যাচ্ছি
+    // Tail-à¦•à§‡ à¦¨à¦¤à§à¦¨ à¦¶à§‡à¦· node-à¦ à¦¨à¦¿à§Ÿà§‡ à¦¯à¦¾à¦šà§à¦›à¦¿
     tail = newNode;
 }
 
