@@ -1,0 +1,208 @@
+{
+  "main": {
+    "id": "097f44cbd119d066",
+    "type": "split",
+    "children": [
+      {
+        "id": "b1d2cd5b33560d6c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "41eaa0682f19b49f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data_Structure/Linked_List/Operation_Complexity.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Operation_Complexity"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "60e14576a1af11a7",
+    "type": "split",
+    "children": [
+      {
+        "id": "dcc645940a11e7a2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "21bab588cd4e51f9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "15c48a0814a8b01a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3dad374cadcb2169",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9cffa72ac8403e06",
+    "type": "split",
+    "children": [
+      {
+        "id": "79b95c084be90138",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cbb6478505a5cd7f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Algorithm/Greedy/Greedy_Cheatsheet/greedy_templates.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "6ebb847af30e5d12",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Algorithm/Greedy/Greedy_Cheatsheet/greedy_templates.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "d2b03efc6af44150",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c9409cbe7469e433",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "063f4c6fbdfd81e8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Algorithm/Greedy/Greedy_Cheatsheet/greedy_templates.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "41eaa0682f19b49f",
+  "lastOpenFiles": [
+    "Data_Structure/Linked_List/List Built-in Functions.md",
+    "Algorithm/Graph_Traversal_Algorithms/Adjacency_Matrics.md",
+    "Data_Structure/Linked_List/Singly_Linked_List/Check_Same.md",
+    "Algorithm/Greedy/Greedy_Cheatsheet/greedy_templates.md",
+    "Codes-main/Insert_Vector.md",
+    "Codes-main/Get Prefix Sum.md",
+    "Codes-main/Duplicate.md",
+    "Codes-main/Binary_search.md",
+    "Codes-main/Aust_WIFI_Pass.md",
+    "Data_Structure/Linked_List/Doubly_Linked_List/Basic_Codes.md",
+    "Data_Structure/Linked_List/Singly_Linked_List/Sorting_Linked_List.md",
+    "Data_Structure/Linked_List/Singly_Linked_List/Reverse_Singly_Linked_List.md",
+    "Data_Structure/Vector Built-in Functions.md",
+    "Data_Structure/Linked_List/Operation_Complexity.md"
+  ]
+}
