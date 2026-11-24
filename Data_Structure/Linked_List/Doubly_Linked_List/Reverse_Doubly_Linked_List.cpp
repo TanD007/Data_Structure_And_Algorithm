@@ -25,7 +25,7 @@ public:
 }
 
 void reverse_doubly(Node *head, Node *tail){
-    for(Node *i= head; *j=tail; i<j; i = i->next ; j = j->prev){
+    for(Node *i= head, *j=tail; i!=j && i->prev != j; i = i->next , j = j->prev){
         swap(i->val, j->val);
     }
 }
@@ -52,9 +52,9 @@ int main() {
 		insertAtTail(head, tail, val);
 	}
 
-	
-	insertAtTail(head, tail, 200);
-	
+	printLinkedList(head);
+	reverse_doubly(head, tail);
+	printLinkedList(head);
 	
 	return 0;
 }
