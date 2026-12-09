@@ -4,17 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "e3f61b7f1b599a31",
+        "id": "29a3835cf8aae8cd",
         "type": "tabs",
         "children": [
           {
-            "id": "9a1339aa54d46987",
+            "id": "e8e9ddf7eb4e69ca",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "vscode-editor",
+              "state": {
+                "file": "Codes-main/Aust_WIFI_Pass.cpp"
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Aust_WIFI_Pass"
             }
           }
         ]
@@ -185,19 +187,24 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "21bab588cd4e51f9",
+  "active": "e8e9ddf7eb4e69ca",
   "lastOpenFiles": [
-    "Algorithm/Graph_Traversal_Algorithms/Adjacency_Matrics.cpp",
-    "Data_Structure/Linked_List/Singly_Linked_List/Sorting_Linked_List.cpp",
-    "Data_Structure/Linked_List/Singly_Linked_List/Reverse_Singly_Linked_List.cpp",
-    "Data_Structure/Linked_List/Singly_Linked_List/Reverse_Printing.cpp",
-    "Data_Structure/Linked_List/Singly_Linked_List/Remove_Duplicates.cpp",
-    "Data_Structure/Linked_List/Singly_Linked_List/Query.cpp",
-    "Data_Structure/Linked_List/Singly_Linked_List/Max_Min_Difference.cpp",
-    "Data_Structure/Linked_List/Singly_Linked_List/Input_Linked_List.cpp",
-    "Data_Structure/Linked_List/Singly_Linked_List/Find_Index.cpp",
-    "Data_Structure/Linked_List/Singly_Linked_List/Delete_At_Tail.cpp",
-    "Data_Structure/Linked_List/Singly_Linked_List/Delete_At_Head.cpp",
+    "Codes-main/Get Prefix Sum.cpp",
+    "Codes-main/Duplicate.cpp",
+    "Codes-main/Binary_search.cpp",
+    "Data_Structure/Vector Built-in Functions.md",
+    "Data_Structure/Stack/STL_Stack.cpp",
+    "Data_Structure/Stack/Stack Built-in Functions.md",
+    "Data_Structure/Stack/Stack_Implement_Using_Array.cpp",
+    "Data_Structure/Binary Tree",
+    "Data_Structure/Stack/Stack_Implement_Using_List.cpp",
+    "Data_Structure/Stack/Implement_Stack_Using_Queue.cpp",
+    "Data_Structure/Queue/Implement_Queue_Using_Stack.cpp",
+    "Data_Structure/Queue/STL_Queue.cpp",
+    "Data_Structure/Queue/Queue_Implement_Using_STL_Library.cpp",
+    "Data_Structure/Queue/Queue Built-in Functions.md",
+    "file:C:/Users/tandi/Downloads/Module 11_ Problem List.docx.md",
+    "file:C:/Users/tandi/Downloads/Module 10_ Practice Problem.md",
     "Data_Structure/Linked_List/Doubly_Linked_List/Reverse_Doubly_Linked_List.md",
     "Data_Structure/Linked_List/Operation_Complexity.md",
     "Data_Structure/Linked_List/List Built-in Functions.md",
@@ -211,7 +218,6 @@
     "Codes-main/Aust_WIFI_Pass.md",
     "Data_Structure/Linked_List/Doubly_Linked_List/Basic_Codes.md",
     "Data_Structure/Linked_List/Singly_Linked_List/Sorting_Linked_List.md",
-    "Data_Structure/Linked_List/Singly_Linked_List/Reverse_Singly_Linked_List.md",
-    "Data_Structure/Vector Built-in Functions.md"
+    "Data_Structure/Linked_List/Singly_Linked_List/Reverse_Singly_Linked_List.md"
   ]
 }
