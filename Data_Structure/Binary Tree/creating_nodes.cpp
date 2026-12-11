@@ -13,14 +13,6 @@ public:
     }
 };
 
-void preorder(Node* root){
-    if(root == NULL) return;
-    cout<<root->val<<" ";
-    preorder(root->left);
-    preorder(root->right);
-}
-
-
 int main() {
     Node* root = new Node(10);
     Node* a = new Node(20);
